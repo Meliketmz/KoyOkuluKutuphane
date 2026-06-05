@@ -1,0 +1,14 @@
+# Eclipse ayarları ve derlenmiş dosyalar
+.metadata/
+bin/
+*.class
+.project
+.settings/
+.classpath
+
+# Veritabanı dosyaları (Özel verileri GitHub'a atma)
+*.db
+*.sqlite
+
+# Diğer
+*.tmp
